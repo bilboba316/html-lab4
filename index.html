@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Journey - Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="#">Journey</a>
+    <div class="header__right">
+      <a class="icon icon--calc" href="#" title="Calculator"></a>
+      <a class="icon icon--news" href="#" title="News"></a>
+      <a class="icon icon--compass" href="#" title="Explore"></a>
+      <p class="welcome">Welcome, <a href="#">Log In</a> or <a href="#">Sign Up</a></p>
+    </div>
+  </header>
+
+  <main class="main">
+    <form class="modal" action="#" method="post">
+      <div class="modal__top">
+        <h1 class="modal__title">Sign Up</h1>
+        <a class="modal__login" href="#">Log In</a>
+      </div>
+
+      <div class="social">
+        <a class="social__btn social__btn--fb" href="#"><span class="social__icon social__icon--fb">f</span><span class="social__text">Facebook</span></a>
+        <a class="social__btn social__btn--g" href="#"><span class="social__icon social__icon--g">G<sup>+</sup></span><span class="social__text">Google</span></a>
+      </div>
+
+      <div class="or"><span>or</span></div>
+
+      <input class="field" type="text" name="first" placeholder="First Name" value="Jason">
+      <input class="field" type="text" name="last" placeholder="Last Name">
+      <input class="field" type="email" name="email" placeholder="Email">
+      <input class="field" type="password" name="password" placeholder="Choose Password">
+      <input class="field" type="password" name="confirm" placeholder="Confirm Password">
+
+      <div class="agree">
+        <input class="agree__input" type="checkbox" id="agree" checked>
+        <label class="agree__label" for="agree"><span class="agree__box"></span><span>Agree our&nbsp;<a href="#">Terms &amp; Conditions</a></span></label>
+      </div>
+
+      <button class="submit" type="submit">Create Account</button>
+    </form>
+  </main>
+
+</body>
+</html>
